@@ -1,0 +1,337 @@
+{
+  "metadata": {
+    "version": "1.0.0",
+    "created_by": "Ary HH",
+    "description": "Example data scenarios for AI Data Center Eco Optimizer",
+    "last_updated": "2026-01-29"
+  },
+  "scenarios": [
+    {
+      "name": "Small Traditional Data Center",
+      "description": "Small enterprise DC with 50 racks, air cooling, typical PUE 1.6",
+      "parameters": {
+        "energy": {
+          "it_load_kw": 250,
+          "facility_load_kw": 150,
+          "target_pue": 1.4,
+          "rpue_monitoring_minutes": 15,
+          "server_utilization_percent": 60,
+          "rack_count": 50
+        },
+        "water": {
+          "wue_target_l_per_kwh": 3.0,
+          "water_loss_per_cycle_percent": 35,
+          "water_ph": 7.2,
+          "water_mineral_level": "Medium",
+          "potable_water_ratio_percent": 70
+        },
+        "carbon": {
+          "cue_target_kg_co2e_per_kwh": 0.6,
+          "grid_carbon_intensity_kg_co2e_per_kwh": 0.85,
+          "scope1_emissions_tco2e_per_year": 5.0,
+          "scope2_emissions_tco2e_per_year": 30.0,
+          "scope3_emissions_tco2e_per_year": 10.0,
+          "carbon_offset_percent": 10
+        },
+        "ai_datacenter": {
+          "cooling_inlet_temp_celsius": 22,
+          "cooling_outlet_temp_celsius": 32,
+          "rack_density_kw_per_rack": 15,
+          "ai_workload_type": "Inference (1x energy)",
+          "gpu_count": 50,
+          "operating_hours_per_day": 24
+        },
+        "additional": {
+          "electricity_cost_rp_per_kwh": 1500,
+          "water_cost_rp_per_liter": 10,
+          "location": "Jakarta",
+          "weather_condition": "Tropical (Hot & Humid)",
+          "renewable_energy_percent": 10,
+          "years_projection": 5
+        }
+      },
+      "expected_results": {
+        "pue_range": [1.5, 1.7],
+        "wue_range": [3.0, 4.5],
+        "cue_range": [0.7, 0.9],
+        "sustainability_score_range": [30, 45]
+      }
+    },
+    {
+      "name": "Modern AI Data Center",
+      "description": "Large AI-focused DC with 200 racks, liquid cooling, target PUE 1.2",
+      "parameters": {
+        "energy": {
+          "it_load_kw": 4000,
+          "facility_load_kw": 800,
+          "target_pue": 1.2,
+          "rpue_monitoring_minutes": 5,
+          "server_utilization_percent": 85,
+          "rack_count": 200
+        },
+        "water": {
+          "wue_target_l_per_kwh": 1.5,
+          "water_loss_per_cycle_percent": 20,
+          "water_ph": 7.0,
+          "water_mineral_level": "Low",
+          "potable_water_ratio_percent": 40
+        },
+        "carbon": {
+          "cue_target_kg_co2e_per_kwh": 0.3,
+          "grid_carbon_intensity_kg_co2e_per_kwh": 0.5,
+          "scope1_emissions_tco2e_per_year": 15.0,
+          "scope2_emissions_tco2e_per_year": 120.0,
+          "scope3_emissions_tco2e_per_year": 25.0,
+          "carbon_offset_percent": 40
+        },
+        "ai_datacenter": {
+          "cooling_inlet_temp_celsius": 18,
+          "cooling_outlet_temp_celsius": 28,
+          "rack_density_kw_per_rack": 60,
+          "ai_workload_type": "Training (2x energy)",
+          "gpu_count": 800,
+          "operating_hours_per_day": 24
+        },
+        "additional": {
+          "electricity_cost_rp_per_kwh": 1400,
+          "water_cost_rp_per_liter": 8,
+          "location": "Surabaya",
+          "weather_condition": "Tropical (Hot & Humid)",
+          "renewable_energy_percent": 45,
+          "years_projection": 5
+        }
+      },
+      "expected_results": {
+        "pue_range": [1.15, 1.25],
+        "wue_range": [1.5, 2.5],
+        "cue_range": [0.25, 0.45],
+        "sustainability_score_range": [60, 75]
+      }
+    },
+    {
+      "name": "Hyperscale Cloud Provider",
+      "description": "Google/AWS-class DC with 500+ racks, advanced cooling, PUE <1.2",
+      "parameters": {
+        "energy": {
+          "it_load_kw": 10000,
+          "facility_load_kw": 1200,
+          "target_pue": 1.1,
+          "rpue_monitoring_minutes": 1,
+          "server_utilization_percent": 90,
+          "rack_count": 500
+        },
+        "water": {
+          "wue_target_l_per_kwh": 0.8,
+          "water_loss_per_cycle_percent": 10,
+          "water_ph": 6.8,
+          "water_mineral_level": "Low",
+          "potable_water_ratio_percent": 20
+        },
+        "carbon": {
+          "cue_target_kg_co2e_per_kwh": 0.15,
+          "grid_carbon_intensity_kg_co2e_per_kwh": 0.3,
+          "scope1_emissions_tco2e_per_year": 30.0,
+          "scope2_emissions_tco2e_per_year": 200.0,
+          "scope3_emissions_tco2e_per_year": 40.0,
+          "carbon_offset_percent": 70
+        },
+        "ai_datacenter": {
+          "cooling_inlet_temp_celsius": 20,
+          "cooling_outlet_temp_celsius": 30,
+          "rack_density_kw_per_rack": 50,
+          "ai_workload_type": "Mixed (1.5x)",
+          "gpu_count": 2000,
+          "operating_hours_per_day": 24
+        },
+        "additional": {
+          "electricity_cost_rp_per_kwh": 1200,
+          "water_cost_rp_per_liter": 5,
+          "location": "Bali",
+          "weather_condition": "Moderate",
+          "renewable_energy_percent": 75,
+          "years_projection": 10
+        }
+      },
+      "expected_results": {
+        "pue_range": [1.08, 1.15],
+        "wue_range": [0.7, 1.2],
+        "cue_range": [0.12, 0.25],
+        "sustainability_score_range": [75, 90]
+      }
+    },
+    {
+      "name": "Legacy Data Center - Needs Upgrade",
+      "description": "Old DC with inefficient cooling, high PUE, target for optimization",
+      "parameters": {
+        "energy": {
+          "it_load_kw": 500,
+          "facility_load_kw": 500,
+          "target_pue": 1.4,
+          "rpue_monitoring_minutes": 30,
+          "server_utilization_percent": 45,
+          "rack_count": 80
+        },
+        "water": {
+          "wue_target_l_per_kwh": 4.0,
+          "water_loss_per_cycle_percent": 45,
+          "water_ph": 8.2,
+          "water_mineral_level": "High",
+          "potable_water_ratio_percent": 90
+        },
+        "carbon": {
+          "cue_target_kg_co2e_per_kwh": 0.7,
+          "grid_carbon_intensity_kg_co2e_per_kwh": 0.95,
+          "scope1_emissions_tco2e_per_year": 20.0,
+          "scope2_emissions_tco2e_per_year": 80.0,
+          "scope3_emissions_tco2e_per_year": 15.0,
+          "carbon_offset_percent": 5
+        },
+        "ai_datacenter": {
+          "cooling_inlet_temp_celsius": 24,
+          "cooling_outlet_temp_celsius": 36,
+          "rack_density_kw_per_rack": 12,
+          "ai_workload_type": "Inference (1x energy)",
+          "gpu_count": 20,
+          "operating_hours_per_day": 20
+        },
+        "additional": {
+          "electricity_cost_rp_per_kwh": 1600,
+          "water_cost_rp_per_liter": 12,
+          "location": "Medan",
+          "weather_condition": "Tropical (Hot & Humid)",
+          "renewable_energy_percent": 5,
+          "years_projection": 5
+        }
+      },
+      "expected_results": {
+        "pue_range": [1.9, 2.1],
+        "wue_range": [4.5, 6.0],
+        "cue_range": [0.9, 1.1],
+        "sustainability_score_range": [10, 25],
+        "priority_recommendations": [
+          "Upgrade cooling system to reduce PUE",
+          "Implement water reclamation to reduce WUE",
+          "Migrate to renewable energy grid",
+          "Optimize server utilization",
+          "Replace legacy hardware"
+        ]
+      }
+    },
+    {
+      "name": "Edge Computing Facility",
+      "description": "Small edge DC for low-latency AI inference, 5G edge computing",
+      "parameters": {
+        "energy": {
+          "it_load_kw": 100,
+          "facility_load_kw": 40,
+          "target_pue": 1.3,
+          "rpue_monitoring_minutes": 10,
+          "server_utilization_percent": 65,
+          "rack_count": 10
+        },
+        "water": {
+          "wue_target_l_per_kwh": 2.0,
+          "water_loss_per_cycle_percent": 25,
+          "water_ph": 7.0,
+          "water_mineral_level": "Low",
+          "potable_water_ratio_percent": 50
+        },
+        "carbon": {
+          "cue_target_kg_co2e_per_kwh": 0.4,
+          "grid_carbon_intensity_kg_co2e_per_kwh": 0.6,
+          "scope1_emissions_tco2e_per_year": 2.0,
+          "scope2_emissions_tco2e_per_year": 15.0,
+          "scope3_emissions_tco2e_per_year": 3.0,
+          "carbon_offset_percent": 25
+        },
+        "ai_datacenter": {
+          "cooling_inlet_temp_celsius": 21,
+          "cooling_outlet_temp_celsius": 30,
+          "rack_density_kw_per_rack": 25,
+          "ai_workload_type": "Inference (1x energy)",
+          "gpu_count": 40,
+          "operating_hours_per_day": 24
+        },
+        "additional": {
+          "electricity_cost_rp_per_kwh": 1550,
+          "water_cost_rp_per_liter": 10,
+          "location": "Bandung",
+          "weather_condition": "Moderate",
+          "renewable_energy_percent": 30,
+          "years_projection": 3
+        }
+      },
+      "expected_results": {
+        "pue_range": [1.35, 1.45],
+        "wue_range": [2.0, 3.0],
+        "cue_range": [0.4, 0.6],
+        "sustainability_score_range": [50, 65]
+      }
+    }
+  ],
+  "benchmarks": {
+    "industry_standards": {
+      "pue": {
+        "world_class": 1.1,
+        "excellent": 1.2,
+        "good": 1.4,
+        "average": 1.6,
+        "poor": 2.0
+      },
+      "wue": {
+        "excellent": 1.0,
+        "good": 2.0,
+        "average": 3.0,
+        "poor": 4.0
+      },
+      "cue": {
+        "excellent": 0.2,
+        "good": 0.4,
+        "average": 0.6,
+        "poor": 0.8
+      }
+    },
+    "real_world_examples": {
+      "google": {
+        "average_pue": 1.10,
+        "best_dc_pue": 1.06,
+        "renewable_energy_percent": 100,
+        "description": "Industry leader in data center efficiency"
+      },
+      "microsoft": {
+        "average_pue": 1.18,
+        "renewable_energy_percent": 80,
+        "description": "Strong focus on underwater and sustainable DCs"
+      },
+      "facebook_meta": {
+        "average_pue": 1.09,
+        "wue_target": 0.2,
+        "renewable_energy_percent": 100,
+        "description": "Open Compute Project leader"
+      },
+      "telkom_indonesia": {
+        "estimated_pue": 1.4,
+        "location": "Jakarta, Surabaya",
+        "description": "Major Indonesian telco data centers"
+      }
+    }
+  },
+  "formulas_reference": {
+    "pue": "Total Facility Energy (kW) / IT Equipment Energy (kW)",
+    "wue": "Annual Water Usage (L) / Annual IT Energy (kWh)",
+    "cue": "Total CO2 Emissions (kg) / Annual IT Energy (kWh)",
+    "sustainability_score": "100 - (PUE-1)*20 - WUE*10 - CUE*30",
+    "ai_energy_multiplier": {
+      "training": 2.0,
+      "inference": 1.0,
+      "mixed": 1.5
+    },
+    "efficiency_degradation": "0.05 * years (5% per year without optimization)"
+  },
+  "notes": {
+    "usage": "Load this JSON file to quickly populate the app with realistic test scenarios",
+    "validation": "All scenarios based on real-world data center studies from ASHRAE, Uptime Institute, and The Green Grid",
+    "regional_context": "Indonesian grid carbon intensity and climate conditions considered",
+    "ai_workloads": "GPU power consumption and rack density reflect 2025-2026 AI hardware trends"
+  }
+}

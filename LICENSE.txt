@@ -1,0 +1,132 @@
+PROPRIETARY SOFTWARE LICENSE
+
+AI Data Center Eco Optimizer
+Copyright (c) 2026 Ary HH (aryhharyanto@proton.me)
+All Rights Reserved.
+
+TERMS AND CONDITIONS
+
+1. GRANT OF LICENSE
+   This software and associated documentation files (the "Software") are 
+   proprietary and confidential. No license is granted for use, copying, 
+   modification, distribution, or any other purpose without explicit written 
+   permission from the copyright holder.
+
+2. RESTRICTIONS
+   You may NOT:
+   - Use the Software for commercial purposes without authorization
+   - Copy, modify, merge, publish, distribute, sublicense, or sell copies
+   - Reverse engineer, decompile, or disassemble the Software
+   - Remove or alter any proprietary notices or labels on the Software
+   - Create derivative works based on the Software
+   - Share the Software with third parties
+   - Use the Software in open-source projects
+
+3. PERMITTED USE
+   Personal and educational use is permitted for evaluation purposes only,
+   subject to the following conditions:
+   - The Software must be used in its original, unmodified form
+   - All copyright notices must remain intact
+   - No redistribution is allowed
+   - Attribution to the author must be maintained
+
+4. INTELLECTUAL PROPERTY
+   All intellectual property rights in the Software, including but not 
+   limited to copyrights, patents, trade secrets, trademarks, and any 
+   other proprietary rights, are owned exclusively by Ary HH.
+
+5. NO WARRANTY
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS 
+   OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, 
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL 
+   THE COPYRIGHT HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, 
+   WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF 
+   OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE 
+   SOFTWARE.
+
+6. DISCLAIMER
+   This Software provides estimates based on standard industry formulas and 
+   general assumptions. It is NOT a substitute for professional energy audits, 
+   sustainability assessments, or consulting services. The author is not 
+   liable for any decisions made based on the Software's outputs.
+
+7. LIMITATION OF LIABILITY
+   In no event shall the copyright holder be liable for any direct, indirect, 
+   incidental, special, exemplary, or consequential damages (including, but 
+   not limited to, procurement of substitute goods or services; loss of use, 
+   data, or profits; or business interruption) however caused and on any 
+   theory of liability, whether in contract, strict liability, or tort 
+   (including negligence or otherwise) arising in any way out of the use 
+   of this Software, even if advised of the possibility of such damage.
+
+8. DATA PRIVACY
+   The Software may collect anonymized usage statistics for improvement 
+   purposes. No personally identifiable information (PII) is collected or 
+   stored. Users are responsible for ensuring their input data complies 
+   with applicable privacy regulations.
+
+9. TERMINATION
+   This license is effective until terminated. Your rights under this 
+   license will terminate automatically without notice if you fail to 
+   comply with any term of this license. Upon termination, you must destroy 
+   all copies of the Software in your possession.
+
+10. COMMERCIAL LICENSING
+    For commercial use, enterprise deployment, white-labeling, or custom 
+    development, please contact:
+    
+    Ary HH
+    Email: aryhharyanto@proton.me
+    
+    Commercial licenses are available with additional features, support, 
+    and service level agreements (SLAs).
+
+11. GOVERNING LAW
+    This license shall be governed by and construed in accordance with the 
+    laws of the Republic of Indonesia, without regard to its conflict of 
+    law provisions.
+
+12. CONTACT
+    For permissions, questions, or licensing inquiries:
+    Email: aryhharyanto@proton.me
+    Subject: "AI Data Center Eco Optimizer - License Inquiry"
+
+13. ACKNOWLEDGMENT
+    By using this Software, you acknowledge that you have read this license, 
+    understand it, and agree to be bound by its terms and conditions.
+
+---
+
+THIRD-PARTY COMPONENTS
+
+This Software uses the following open-source libraries, each subject to 
+their respective licenses:
+
+- Streamlit (Apache License 2.0)
+- Pandas (BSD 3-Clause License)
+- NumPy (BSD License)
+- Plotly (MIT License)
+- Scikit-learn (BSD 3-Clause License)
+- PuLP (BSD License)
+- FPDF (LGPL License)
+- OpenPyXL (MIT License)
+
+These libraries are used under their respective open-source licenses and 
+are not covered by this proprietary license. Full license texts for these 
+components can be found in their respective documentation.
+
+---
+
+VERSION HISTORY
+
+v1.0 (2026-01-29)
+- Initial release
+- Core modules: Energy, Water, Carbon, AI Data Center
+- Analytics & Optimization features
+- Visualization & Scenario Simulation
+- Export to CSV, Excel, PDF
+
+---
+
+Last Updated: January 29, 2026
+Copyright (c) 2026 Ary HH. All Rights Reserved.
